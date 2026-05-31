@@ -1,19 +1,31 @@
-# Jeel Viradiya
+# Hi, I'm Jeel Viradiya 👋
 
-## About Me
-I am a Computer Science student at Parul University.
+## 🚀 About Me
+Computer Science Engineering student passionate about Full Stack Development and Data Structures & Algorithms.
 
-## Skills
+## 🛠️ Tech Stack
 - Java
 - React.js
-- MongoDB
 - Node.js
 - Express.js
+- MongoDB
+- MySQL
+- Git & GitHub
 
-## Projects
+## 📚 Currently Learning
+- Advanced React
+- DSA in Java
+- System Design
 
+## 💻 Featured Project
 ### Portfolio Website
-A personal portfolio website built with React.
+A responsive personal portfolio built with React.js showcasing my projects, skills, and achievements.
 
-### Placement Predictor
-A web application for placement analysis.
+## 🏆 Achievements
+- Solved problems on LeetCode
+- Built Full Stack Projects
+- Active GitHub Contributor
+
+## 📫 Connect With Me
+- GitHub: github.com/Jeelviradiya2006
+- LeetCode: leel9428
